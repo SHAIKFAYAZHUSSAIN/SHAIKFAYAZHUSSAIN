@@ -1,22 +1,22 @@
-# 💫 About Me:
-Just a curious sepian with lot of hobbies<br>trying to build something new and good<br>Rice can turn into flour but not viceversa
+# Hi, I’m Fayaz. I make things easy.
 
+I’m **Shaik Fayaz Hussain**, a third-year Computer Science and Engineering student at G. Pulla Reddy Engineering College. I’m learning machine learning and Python backend development by building tools for problems I run into.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/fayazshaik3024) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/http://linkedin.com/in/fayazshaikhussain-cse/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sfayazh15@gmail.com) 
+I’m looking for a **May–July 2027 research internship** in applied machine learning, natural language processing or information retrieval.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=SHAIKFAYAZHUSSAIN&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=SHAIKFAYAZHUSSAIN&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=SHAIKFAYAZHUSSAIN&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+[LinkedIn](https://www.linkedin.com/in/fayazshaikhussain-cse/) · [Email](mailto:sfayazh15@gmail.com)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Selected projects
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=SHAIKFAYAZHUSSAIN&limit=5&theme=dark&combine_all_yearly_contributions=true)
+| Project | What it does |
+| --- | --- |
+| [Sabaq](https://github.com/SHAIKFAYAZHUSSAIN/Sabaq) · [Demo](https://sabaq-delta.vercel.app/) | Helps readers choose the right meaning of a word in context. It uses clues from the surrounding sentence and WordNet to rank possible definitions. |
+| [Reviewable](https://github.com/SHAIKFAYAZHUSSAIN/Reviewable) | Uses TF-IDF and logistic regression to distinguish computer-generated product reviews from human-written ones. |
+| [Ghost Tab](https://github.com/SHAIKFAYAZHUSSAIN/ghost-tab) · [Demo](https://getghosttab.vercel.app/) | I often have 30+ tabs open and forget why I opened them. Ghost Tab groups related tabs by activity and keeps browsing data on the device. |
+| [MaanakSetu](https://github.com/SHAIKFAYAZHUSSAIN/MaanakSetu) · [Demo](https://maanaksetu.vercel.app/) | Helps procurement teams find Indian standards that match the technical requirements in a tender. |
 
----
-[![](https://komarev.com/ghpvc/?username=SHAIKFAYAZHUSSAIN&icon=0&color=0)]
+## Questions I want to test
+
+- **Sabaq** — How much context does the system need to tell a river bank from a financial bank?
+- **Reviewable** — How well does a classifier trained on one product category recognize generated reviews in another?
+- **Ghost Tab** — When I switch between tasks in one window, do tab-switching patterns group my work more accurately than website names alone?
