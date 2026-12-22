@@ -1,6 +1,6 @@
-![Hi, I’m Fayaz. I make things easy. A little ghost reads a book in a browser tab.](https://raw.githubusercontent.com/SHAIKFAYAZHUSSAIN/SHAIKFAYAZHUSSAIN/main/assets/fayaz-banner.svg)
+![Hi, I’m Fayaz. I make things easy. A clapperboard, books, fountain pen and camera.](https://raw.githubusercontent.com/SHAIKFAYAZHUSSAIN/SHAIKFAYAZHUSSAIN/main/assets/studio-banner.svg)
 
-<p align="center"><i>Usually reading something. Occasionally closing a tab.</i></p>
+<p align="center"><i>Some ideas become stories. Some become code.</i></p>
 
 ## ✦ Featured projects
 
@@ -19,6 +19,8 @@ I built Sabaq because looking up a word kept pulling me out of the story. Select
 I built Ghost Tab to remember what I was doing yesterday. It groups related tabs by activity, even when several projects share a window. Your browsing data stays on your device.
 
 [Explore Ghost Tab ↗](https://getghosttab.vercel.app/) &nbsp; · &nbsp; [Source code](https://github.com/SHAIKFAYAZHUSSAIN/ghost-tab)
+
+![A rolling film strip with glowing squares marking days I committed code.](https://raw.githubusercontent.com/SHAIKFAYAZHUSSAIN/SHAIKFAYAZHUSSAIN/main/assets/film-strip.svg)
 
 ## On the side
 
