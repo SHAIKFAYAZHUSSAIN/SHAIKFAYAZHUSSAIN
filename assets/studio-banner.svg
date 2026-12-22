@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="330" viewBox="0 0 1120 330">
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#071929"/><stop offset="1" stop-color="#164952"/></linearGradient>
+<radialGradient id="glass" cx=".3" cy=".2"><stop stop-color="#7df6d4"/><stop offset=".4" stop-color="#17536a"/><stop offset="1" stop-color="#07172d"/></radialGradient>
+<pattern id="stripe" width="54" height="32" patternUnits="userSpaceOnUse"><path fill="#ffebc6" d="M0 0H25L45 32H20Z"/></pattern>
+</defs>
+<rect width="1120" height="330" rx="25" fill="url(#bg)"/>
+<path d="M34 65V32H68M1052 32H1086V65M34 265V298H68M1052 298H1086V265" stroke="#609698" stroke-width="2" fill="none"/>
+<text x="71" y="155" font-family="Georgia,DejaVu Serif,serif" font-weight="bold" font-size="68" letter-spacing="-3" fill="#fff0d4">Hi, I’m <tspan fill="#72f5d1">Fayaz.</tspan></text>
+<text x="76" y="217" fill="#fff0d4" font-family="DejaVu Sans,sans-serif" font-size="34">I make things easy.</text>
+<ellipse cx="818" cy="274" rx="239" ry="15" fill="#071c2a" opacity=".6"/>
+<g transform="translate(666 99) rotate(-6)" stroke="#061829" stroke-width="5" stroke-linejoin="round">
+<rect width="225" height="146" rx="9" fill="#112738"/>
+<path d="M0 0H225V32H0Z" fill="url(#stripe)"/>
+<g transform="rotate(-8) translate(0 -31)"><rect width="225" height="31" rx="4" fill="#112738"/><rect width="225" height="31" fill="url(#stripe)" stroke="none"/></g>
+<circle cx="9" cy="2" r="10" fill="#ffad64"/>
+<path d="M15 56H208M15 90H208M85 56V118M152 56V118" fill="none" stroke="#b0d4cd" stroke-width="2"/>
+</g>
+<g stroke="#081e30" stroke-width="4" stroke-linejoin="round">
+<g transform="translate(605 231)"><rect width="240" height="39" rx="11" fill="#46c8b2"/><path d="M36 6H239Q231 20 239 33H36Z" fill="#ffe8bc"/><path d="M44 17H228M76 24H229" stroke="#dbae80" stroke-width="2"/><path d="M16 5V34" stroke="#fce5b6"/></g><g transform="translate(618 196)"><rect width="240" height="39" rx="11" fill="#ee9363"/><path d="M36 6H239Q231 20 239 33H36Z" fill="#ffe8bc"/><path d="M44 17H228M76 24H229" stroke="#dbae80" stroke-width="2"/><path d="M16 5V34" stroke="#fce5b6"/></g><g transform="translate(631 161)"><rect width="240" height="39" rx="11" fill="#79acbf"/><path d="M36 6H239Q231 20 239 33H36Z" fill="#ffe8bc"/><path d="M44 17H228M76 24H229" stroke="#dbae80" stroke-width="2"/><path d="M16 5V34" stroke="#fce5b6"/></g>
+<g transform="translate(848 152)">
+<path d="M20 3V-12H52V3M66 0L77 -22H132L144 0" fill="#ffcb84"/>
+<rect width="188" height="117" rx="16" fill="#aacac4"/><path d="M1 34H187V94H1Z" fill="#102538"/>
+<rect x="14" y="11" width="27" height="11" rx="3" fill="#ffefca"/><circle cx="165" cy="18" r="5" fill="#ff8363" stroke="none"/>
+<circle cx="101" cy="61" r="61" fill="#476876"/><circle cx="101" cy="61" r="49" fill="#0c1e2f" stroke="#a4d9d0"/><circle cx="101" cy="61" r="37" fill="url(#glass)"/><circle cx="101" cy="61" r="19" fill="#06192c"/><circle cx="87" cy="46" r="8" fill="#fff7dd" stroke="none"/>
+</g>
+<g transform="translate(563 262) rotate(-68)"><path d="M0 0L19 -10H48V10H19Z" fill="#ffd491"/><rect x="39" y="-11" width="152" height="22" rx="9" fill="#12394a"/><path d="M46 -10V10M120 -10V10M138 -4H179" stroke="#ffce88"/></g>
+</g></svg>
