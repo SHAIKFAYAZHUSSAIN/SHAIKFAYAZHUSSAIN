@@ -1,34 +1,30 @@
-<h1 align="center">Hi, I’m Fayaz. I make things easy.</h1>
+![Hi, I’m Fayaz. I make things easy. A little ghost reads a book in a browser tab.](https://raw.githubusercontent.com/SHAIKFAYAZHUSSAIN/SHAIKFAYAZHUSSAIN/main/assets/fayaz-banner.svg)
 
-<p align="center">
-  <strong>Shaik Fayaz Hussain</strong> · Computer Science &amp; Engineering<br>
-  G. Pulla Reddy Engineering College
-</p>
+<p align="center"><i>Usually reading something. Occasionally closing a tab.</i></p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/fayazshaikhussain-cse/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:sfayazh15@gmail.com">Email</a>
-</p>
+## ✦ Featured projects
 
-I’m a third-year student exploring machine learning and Python backend development. My projects often start with a small frustration, like losing my place in an article to look up a word or reopening 30 tabs and forgetting what I was working on.
+### 01 &nbsp; [Sabaq · سبق](https://github.com/SHAIKFAYAZHUSSAIN/Sabaq)
 
-## Currently building
+**One word. Five meanings. You only need one.**
 
-**[Reviewable](https://github.com/SHAIKFAYAZHUSSAIN/Reviewable)** &nbsp;·&nbsp; Text classification  
-I’m studying how a TF-IDF and logistic regression model distinguishes computer-generated product reviews from human-written ones. My focus is on how duplicate reviews and product categories affect evaluation.
+I built Sabaq because looking up a word kept pulling me out of the story. Select a word in an article or PDF and Sabaq uses the sentence around it to find the meaning that fits.
 
-**[Ghost Tab](https://github.com/SHAIKFAYAZHUSSAIN/ghost-tab)** &nbsp;·&nbsp; Browser productivity &nbsp;·&nbsp; [Try the demo ↗](https://getghosttab.vercel.app/)  
-I’m working on grouping tabs by activity so I can pick up where I left off, even when several tasks share a window. Browsing data stays on the device.
+[Try Sabaq ↗](https://sabaq-delta.vercel.app/) &nbsp; · &nbsp; [Source code](https://github.com/SHAIKFAYAZHUSSAIN/Sabaq)
 
-## More projects
+### 02 &nbsp; [Ghost Tab](https://github.com/SHAIKFAYAZHUSSAIN/ghost-tab)
 
-**[Sabaq · سبق](https://github.com/SHAIKFAYAZHUSSAIN/Sabaq)** &nbsp;·&nbsp; Natural language processing &nbsp;·&nbsp; [Try the demo ↗](https://sabaq-delta.vercel.app/)  
-A reading companion that uses the surrounding sentence and WordNet to rank possible meanings of a word in articles and PDFs.
+**30 tabs open. One of them was important.**
 
-**[MaanakSetu](https://github.com/SHAIKFAYAZHUSSAIN/MaanakSetu)** &nbsp;·&nbsp; Information retrieval &nbsp;·&nbsp; [Try the demo ↗](https://maanaksetu.vercel.app/)  
-Helps procurement teams find Indian standards that match the technical requirements in a tender.
+I built Ghost Tab to remember what I was doing yesterday. It groups related tabs by activity, even when several projects share a window. Your browsing data stays on your device.
+
+[Explore Ghost Tab ↗](https://getghosttab.vercel.app/) &nbsp; · &nbsp; [Source code](https://github.com/SHAIKFAYAZHUSSAIN/ghost-tab)
+
+## On the side
+
+- **[Reviewable](https://github.com/SHAIKFAYAZHUSSAIN/Reviewable)** — Exploring how to spot computer-generated product reviews.
+- **[MaanakSetu](https://github.com/SHAIKFAYAZHUSSAIN/MaanakSetu)** — Matching tender requirements to Indian standards. [Demo ↗](https://maanaksetu.vercel.app/)
 
 ---
 
-**Research internships · May–July 2027**  
-I’m looking for opportunities in applied machine learning, natural language processing and information retrieval. [Get in touch](mailto:sfayazh15@gmail.com)
+<p align="center"><strong>Say hello</strong> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/fayazshaikhussain-cse/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:sfayazh15@gmail.com">Email</a></p>
